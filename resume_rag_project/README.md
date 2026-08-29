@@ -22,9 +22,9 @@ notebooks/resume_rag_analysis.ipynb   Experimentation & analysis notebook (pre-e
 
 ```bash
 pip install chromadb sentence-transformers rank-bm25 scikit-learn pandas numpy matplotlib joblib jupyter
-python generate_dataset.py        # (already generated; re-run to regenerate)
-python resume_rag.py --rebuild    # builds the vector store from resumes/
-python evaluate.py                # runs the matcher against all 6 JDs, writes metrics.json
+python generate_dataset.py        
+python resume_rag.py --rebuild    
+python evaluate.py                
 ```
 
 Try a single match from the command line:
